@@ -1,0 +1,189 @@
+{
+  "products": [
+    {
+      "id": 5,
+      "merchant_id": "87786898978",
+      "store_name": "sous",
+      "product_name": "tajin",
+      "price": 50.0,
+      "image_url": "/static/uploads/87786898978_20260705122425.jpg",
+      "whatsapp_number": "897898798789",
+      "description": "",
+      "created_at": "2026-07-05 12:24"
+    },
+    {
+      "id": 4,
+      "merchant_id": "87786898978",
+      "store_name": "AWANI SOUS",
+      "product_name": "KISAN",
+      "price": 343.0,
+      "image_url": "",
+      "whatsapp_number": "0697077164",
+      "description": "",
+      "created_at": "2026-07-05 12:21"
+    },
+    {
+      "id": 3,
+      "merchant_id": "67567757859",
+      "store_name": "7563",
+      "product_name": "JHFYUD",
+      "price": 7865.0,
+      "image_url": "/static/uploads/67567757859_20260704154719.jpg",
+      "whatsapp_number": "78656",
+      "description": "HHJFS",
+      "created_at": "2026-07-04 15:47"
+    },
+    {
+      "id": 2,
+      "merchant_id": "6536765783678",
+      "store_name": "AMIN",
+      "product_name": "KISAN",
+      "price": 124.0,
+      "image_url": "/static/uploads/6536765783678_20260704153354.jpg",
+      "whatsapp_number": "7573689303",
+      "description": "TAJIN",
+      "created_at": "2026-07-04 15:33"
+    },
+    {
+      "id": 1,
+      "merchant_id": "0697077164",
+      "store_name": "zaid",
+      "product_name": "tajin",
+      "price": 200.0,
+      "image_url": "/static/uploads/0697077164_20260704143608.jpg",
+      "whatsapp_number": "0697077164",
+      "description": "ZWIN",
+      "created_at": "2026-07-04 14:36"
+    }
+  ],
+  "users": [
+    {
+      "phone_number": "0697077164",
+      "points_balance": 10,
+      "history": [
+        {
+          "type": "earn",
+          "points": 10,
+          "description": "هدية ترحيبية عند التسجيل",
+          "date": "2026-07-04 14:17"
+        }
+      ]
+    },
+    {
+      "phone_number": "067765567",
+      "points_balance": 10,
+      "history": [
+        {
+          "type": "earn",
+          "points": 10,
+          "description": "هدية ترحيبية عند التسجيل",
+          "date": "2026-07-04 14:17"
+        }
+      ]
+    },
+    {
+      "phone_number": "55566666666",
+      "points_balance": 10,
+      "history": [
+        {
+          "type": "earn",
+          "points": 10,
+          "description": "هدية ترحيبية عند التسجيل",
+          "date": "2026-07-04 14:18"
+        }
+      ]
+    },
+    {
+      "phone_number": "875656789876",
+      "points_balance": 10,
+      "history": [
+        {
+          "type": "earn",
+          "points": 10,
+          "description": "هدية ترحيبية عند التسجيل",
+          "date": "2026-07-04 14:36"
+        }
+      ]
+    },
+    {
+      "phone_number": "yassine",
+      "points_balance": 10,
+      "history": [
+        {
+          "type": "earn",
+          "points": 10,
+          "description": "هدية ترحيبية عند التسجيل",
+          "date": "2026-07-04 15:48"
+        }
+      ]
+    },
+    {
+      "phone": "8978687897",
+      "user_type": "customer",
+      "password": "123",
+      "points": 10,
+      "history": [
+        {
+          "description": "هدية ترحيبية عند التسجيل",
+          "points": 10
+        }
+      ]
+    }
+  ],
+  "merchants": [
+    {
+      "phone_number": "0697077164",
+      "password": "9999",
+      "created_at": "2026-07-04 14:35"
+    },
+    {
+      "phone_number": "6536765783678",
+      "password": "757865",
+      "created_at": "2026-07-04 15:30"
+    },
+    {
+      "phone_number": "yassine",
+      "password": "123456789@",
+      "created_at": "2026-07-04 15:34"
+    },
+    {
+      "phone_number": "67567757859",
+      "password": "8756765",
+      "created_at": "2026-07-04 15:46"
+    },
+    {
+      "phone_number": "87786898978",
+      "password": "IHUJUKD",
+      "created_at": "2026-07-05 12:20"
+    },
+    {
+      "phone_number": "76876888897",
+      "password": "JGJHGJHJHG",
+      "created_at": "2026-07-05 12:25"
+    }
+  ],
+  "orders": [
+    {
+      "order_id": 2,
+      "product_id": 5,
+      "product_name": "tajin",
+      "price": 50.0,
+      "merchant_id": "87786898978",
+      "store_name": "sous",
+      "customer_phone": "8978687897",
+      "status": "قيد الانتظار",
+      "date": "2026-07-05 12:24"
+    },
+    {
+      "order_id": 1,
+      "product_id": 5,
+      "product_name": "tajin",
+      "price": 50.0,
+      "merchant_id": "87786898978",
+      "store_name": "sous",
+      "customer_phone": "8978687897",
+      "status": "قيد الانتظار",
+      "date": "2026-07-05 12:24"
+    }
+  ]
+}

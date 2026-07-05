@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AWANINA - منصة الأواني المنزلية</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700&display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Tajawal', sans-serif; }
+        .hero-bg {
+            background-image: linear-gradient(to bottom, rgba(44, 15, 15, 0.75), rgba(26, 6, 6, 0.9)), 
+                              url('/static/uploads/bg-awanina.jpg');
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+        }
+    </style>
+</head>
+<body class="hero-bg min-h-screen flex flex-col justify-between text-gray-800">
+
+    <div class="container mx-auto px-4 pt-10 text-center max-w-2xl flex-grow flex flex-col justify-center items-center">
+        <div class="text-4xl md:text-5xl font-bold text-[#ffd700] mb-3 tracking-wide drop-shadow-lg">
+            🛒 AWANINA 🛒
+        </div>
+        <div class="bg-[#ffd700] text-[#7a1a1a] text-[11px] font-bold px-4 py-1 rounded-full shadow-md mb-4 uppercase">
+            ✨ نرحب بكم في منصة 🛒AWANINA🛒المتكاملة
+        </div>
+        <h1 class="text-2xl md:text-3xl font-bold text-white mb-3 drop-shadow-md">
+            كل ما تحتاجونه من أواني عالية الجودة
+        </h1>
+    </div>
+
+    <!-- فورم الدخول في الأسفل -->
+    <div class="w-full max-w-md mx-auto px-4 pb-10">
+        <div class="bg-white/95 backdrop-blur-md p-5 rounded-2xl shadow-2xl border-t-4 border-[#ffd700]">
+            <h2 class="text-base font-bold text-[#7a1a1a] text-center mb-1">تسجيل الدخول للمنصة</h2>
+            <p class="text-[11px] text-gray-500 text-center mb-4">اختر نوع حسابك للولوج فوراً إلى السوق</p>
+            
+            <form action="/login" method="POST" class="space-y-3.5">
+                <div>
+                    <div class="grid grid-cols-2 gap-2.5">
+                        <label class="flex items-center justify-center p-2.5 border rounded-xl cursor-pointer bg-gray-50 hover:bg-amber-50/40 transition">
+                            <input type="radio" name="user_type" value="customer" checked onchange="togglePassword(false)" class="accent-[#7a1a1a] ml-2">
+                            <span class="text-xs font-bold text-gray-700">🛍️ زبون (مشتري)</span>
+                        </label>
+                        <label class="flex items-center justify-center p-2.5 border rounded-xl cursor-pointer bg-gray-50 hover:bg-amber-50/40 transition">
+                            <input type="radio" name="user_type" value="merchant" onchange="togglePassword(true)" class="accent-[#7a1a1a] ml-2">
+                            <span class="text-xs font-bold text-gray-700">🏪 تاجر (بائع)</span>
+                        </label>
+                    </div>
+                </div>
+
+                <div>
+                    <label for="phone" class="block text-xs font-bold text-gray-600 mb-1">رقم الهاتف (الواتساب):</label>
+                    <div class="relative">
+                        <span class="absolute inset-y-0 right-0 flex items-center pr-3 text-xs">🇲🇦</span>
+                        <input type="tel" id="phone" name="phone" required placeholder="0600000000" class="w-full p-2.5 pr-10 bg-gray-50 border rounded-xl text-sm focus:outline-none focus:ring-2 focus:ring-[#7a1a1a]">
+                    </div>
+                </div>
+
+                <!-- حقل كلمة السر المخفي للتاجر يظهر فقط عند اختياره -->
+                <div id="password-container" class="hidden">
+                    <label for="password" class="block text-xs font-bold text-gray-600 mb-1">كلمة السر (السرية):</label>
+                    <input type="password" id="password" name="password" placeholder="••••••••" class="w-full p-2.5 bg-gray-50 border rounded-xl text-sm focus:outline-none focus:ring-2 focus:ring-[#7a1a1a]">
+                    <p class="text-[9px] text-gray-400 mt-1">إذا كنت تاجر جديد، كلمة السر هذه ستصبح هي المعتمدة لحسابك.</p>
+                </div>
+
+                <button type="submit" class="w-full bg-[#7a1a1a] hover:bg-[#5f1313] text-white font-bold p-2.5 rounded-xl text-sm shadow-md transition transform active:scale-95 flex items-center justify-center gap-2">
+                    <span>الدخول للمنصة</span> ➔
+                </button>
+            </form>
+        </div>
+        <p class="text-center text-[10px] text-gray-400 mt-4">جميع الحقوق محفوظة © 2026 AWANINA</p>
+    </div>
+
+    <script>
+        function togglePassword(show) {
+            const container = document.getElementById('password-container');
+            const passInput = document.getElementById('password');
+            if (show) {
+                container.classList.remove('hidden');
+                passInput.required = true;
+            } else {
+                container.classList.add('hidden');
+                passInput.required = false;
+                passInput.value = '';
+            }
+        }
+    </script>
+</body>
+</html>
